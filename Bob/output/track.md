@@ -1,20 +1,16 @@
-**Ariana Grande**（アリアナ・グランデ）の8thアルバム『**Petal**』の曲順リストです。
 
-ご指定の条件（`composer` 列は略称を使わず正式名、それ以外の列は通称表記）に沿って作成した Markdown ソースを出力します。
+# Dawn Richard - creole culture (Tracklist)
 
-```markdown
-| # | タイトル | composer | performer | producer | time |
-|---|---|---|---|---|---|
-| 1 | kiss me | Ariana Grande, Ilya Salmanzadeh | Ariana Grande | Ariana Grande, ILYA | 3:39 |
-| 2 | hate that i made you love me | Ariana Grande, Ilya Salmanzadeh, Max Martin | Ariana Grande | Ariana Grande, ILYA, Max Martin | 3:17 |
-| 3 | petal | Ariana Grande, Ilya Salmanzadeh, Max Martin | Ariana Grande | Ariana Grande, ILYA, Max Martin | 3:04 |
-| 4 | stay | Ariana Grande, Ilya Salmanzadeh, Max Martin | Ariana Grande | Ariana Grande, ILYA, Max Martin | 2:28 |
-| 5 | oh well | Ariana Grande, Ilya Salmanzadeh | Ariana Grande | Ariana Grande, ILYA | 3:16 |
-| 6 | big feelings | Ariana Grande, Ilya Salmanzadeh | Ariana Grande | Ariana Grande, ILYA | 2:53 |
-| 7 | freak | Ariana Grande, Ilya Salmanzadeh | Ariana Grande | Ariana Grande, ILYA | 3:19 |
-| 8 | warning signs (interlude) | Ariana Grande, Ilya Salmanzadeh | Ariana Grande | Ariana Grande, ILYA | 1:17 |
-| 9 | like i do | Ariana Grande, Ilya Salmanzadeh | Ariana Grande | Ariana Grande, ILYA | 2:47 |
-| 10 | never get over me | Ariana Grande, Ilya Salmanzadeh | Ariana Grande | Ariana Grande, ILYA | 3:48 |
-| 11 | bad thing (bunny hop) | Ariana Grande, Ilya Salmanzadeh | Ariana Grande | Ariana Grande, ILYA | 3:28 |
-| 12 | nowhere, nobody | Ariana Grande, Ilya Salmanzadeh | Ariana Grande | Ariana Grande, ILYA | 2:52 |
-```
+| # | Title | Composer | Performer | Producer | Time |
+| :-: | :--- | :--- | :--- | :--- | :---: |
+| 1 | a creole culture intro | Dawn Richard, Big Freedia, Allen Toussaint (Sample: "Girl Callin'") | Dawn Richard, Big Freedia, Greg Paul (Drums), Brandon Cordoba (Keys, Synth) | Machinedrum | 2:30 |
+| 2 | enough | Dawn Richard, Ophlin Russell, Winston Delano Riley (Sample: "Bam Bam") | Dawn Richard, Marlon Spears (Bass), Greg Paul (Drums), Brandon Cordoba (Keys, Synth), Brian Hargrove (Keys, Synth), Ahmad DuBose-Dawson (Percussion), David Otis (Saxophone), Jonah Levine (Trombone), Christophe Landry (Voice), Clif St. Laurent (Voice) | Dawn Richard, Katalyst Collective (Executive) | 3:21 |
+| 3 | only fans | Dawn Richard | Dawn Richard, Brandon Cordoba (Keys, Synth), David Otis (Saxophone) | Machinedrum | 3:03 |
+| 4 | chuuuuurch | Dawn Richard | Dawn Richard, Anjelika "Jelly" Joseph, Bernard McPherson (Choir), Chrishira Perrier (Choir), Ciara Reed (Choir), Marcella Ratcliff (Choir), Marlon Spears (Bass), Greg Paul (Drums), Brandon Cordoba (Keys, Synth, Organ, Synth Bass), Ahmad DuBose-Dawson (Percussion), David Otis (Saxophone), Jonah Levine (Trombone), Louisiana French @LouisianaCreole (Voice) | Dawn Richard, Eric Heigle, Michael De'Jour Thomas | 3:51 |
+| 5 | groove city | Amadee Castenell, Robert Dabon, Frank Richard, Dwight Richards, Joseph Smith, Mario Tio, Kenneth Williams | Dawn Richard, Frank Richard, Chocolate Milk, Greg Paul (Percussion) | Machinedrum | 3:41 |
+| 6 | l v r | Dawn Richard | Dawn Richard, Tarriona "Tank" Ball, Greg Paul (Drums), Alfredo Colòn (EWI), Brian Hargrove (Keys), Brandon Cordoba (Keys, Synth, Synth Bass), Ahmad DuBose-Dawson (Percussion), David Otis (Saxophone), Jonah Levine (Trombone), Louisiana French @LouisianaCreole (Voice) | Dawn Richard, Katalyst Collective (Executive) | 2:32 |
+| 7 | pilates | Dawn Richard | Dawn Richard, Marlon Spears (Bass), Greg Paul (Drums), Brandon Cordoba (Keys, Synth), Ahmad DuBose-Dawson (Percussion), David Otis (Saxophone), Jonah Levine (Trombone), Christophe Landry (Voice), Clif St. Laurent (Voice) | Dawn Richard, Katalyst Collective (Executive) | 4:46 |
+| 8 | baby, can we? | Dawn Richard, Durand Bernarr | Dawn Richard, Durand Bernarr, Marlon Spears (Bass), Greg Paul (Drums), Brandon Cordoba (Keys, Synth, Synth Bass), Ahmad DuBose-Dawson (Percussion) | Katalyst Collective | 4:06 |
+| 9 | motives | Dawn Richard | Dawn Richard, Greg Paul (Drums), Brandon Cordoba (Keys, Synth, Synth Bass), Ahmad DuBose-Dawson (Percussion), David Otis (Saxophone), Jonah Levine (Trombone) | Dawn Richard, Katalyst Collective (Executive) | 4:48 |
+| 10 | fiesta | Dawn Richard | Dawn Richard, Marlon Spears (Bass), Greg Paul (Drums), Ahmad DuBose-Dawson (Percussion), Brandon Cordoba (Piano, Keys, Synth, Synth Bass), David Otis (Saxophone), Jonah Levine (Trombone), Louisiana French @LouisianaCreole (Voice) | Dawn Richard, Katalyst Collective (Executive) | 6:08 |
+| 11 | faith in the fire | Dawn Richard | Dawn Richard, Brian Sanborn (Guitar), Caleb Wright (Guitar), Brandon Cordoba (Keys, Synth Pads), Greg Paul (Percussion) | Caleb Wright | 4:16 |
