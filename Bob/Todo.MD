@@ -70,8 +70,7 @@ node Bob/allmusic_track_scraper.js <AllMusic アルバム URL> my_album_tracks.h
 
 ### 5. Guestのリストを作る
 
-以下のカンマ区切り形式でゲストリストを作成・反映:
-```text
+以下のカンマ区切り形式でゲストリストを作成
 Guest1, Guest2, Guest3
 ```
 

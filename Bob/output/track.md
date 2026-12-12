@@ -1,16 +1,24 @@
+John Legendのアルバム『**Muse**』（全16曲）の曲順リストのMarkdownソースです。**Composer**列はフルネーム（省略なし）で記載し、**Performer**および**Producer**列は通称（ステージネーム等）で統一しています。
 
-# Dawn Richard - creole culture (Tracklist)
+```markdown
+# John Legend – Muse (Tracklist)
 
-| # | Title | Composer | Performer | Producer | Time |
-| :-: | :--- | :--- | :--- | :--- | :---: |
-| 1 | a creole culture intro | Dawn Richard, Big Freedia, Allen Toussaint (Sample: "Girl Callin'") | Dawn Richard, Big Freedia, Greg Paul (Drums), Brandon Cordoba (Keys, Synth) | Machinedrum | 2:30 |
-| 2 | enough | Dawn Richard, Ophlin Russell, Winston Delano Riley (Sample: "Bam Bam") | Dawn Richard, Marlon Spears (Bass), Greg Paul (Drums), Brandon Cordoba (Keys, Synth), Brian Hargrove (Keys, Synth), Ahmad DuBose-Dawson (Percussion), David Otis (Saxophone), Jonah Levine (Trombone), Christophe Landry (Voice), Clif St. Laurent (Voice) | Dawn Richard, Katalyst Collective (Executive) | 3:21 |
-| 3 | only fans | Dawn Richard | Dawn Richard, Brandon Cordoba (Keys, Synth), David Otis (Saxophone) | Machinedrum | 3:03 |
-| 4 | chuuuuurch | Dawn Richard | Dawn Richard, Anjelika "Jelly" Joseph, Bernard McPherson (Choir), Chrishira Perrier (Choir), Ciara Reed (Choir), Marcella Ratcliff (Choir), Marlon Spears (Bass), Greg Paul (Drums), Brandon Cordoba (Keys, Synth, Organ, Synth Bass), Ahmad DuBose-Dawson (Percussion), David Otis (Saxophone), Jonah Levine (Trombone), Louisiana French @LouisianaCreole (Voice) | Dawn Richard, Eric Heigle, Michael De'Jour Thomas | 3:51 |
-| 5 | groove city | Amadee Castenell, Robert Dabon, Frank Richard, Dwight Richards, Joseph Smith, Mario Tio, Kenneth Williams | Dawn Richard, Frank Richard, Chocolate Milk, Greg Paul (Percussion) | Machinedrum | 3:41 |
-| 6 | l v r | Dawn Richard | Dawn Richard, Tarriona "Tank" Ball, Greg Paul (Drums), Alfredo Colòn (EWI), Brian Hargrove (Keys), Brandon Cordoba (Keys, Synth, Synth Bass), Ahmad DuBose-Dawson (Percussion), David Otis (Saxophone), Jonah Levine (Trombone), Louisiana French @LouisianaCreole (Voice) | Dawn Richard, Katalyst Collective (Executive) | 2:32 |
-| 7 | pilates | Dawn Richard | Dawn Richard, Marlon Spears (Bass), Greg Paul (Drums), Brandon Cordoba (Keys, Synth), Ahmad DuBose-Dawson (Percussion), David Otis (Saxophone), Jonah Levine (Trombone), Christophe Landry (Voice), Clif St. Laurent (Voice) | Dawn Richard, Katalyst Collective (Executive) | 4:46 |
-| 8 | baby, can we? | Dawn Richard, Durand Bernarr | Dawn Richard, Durand Bernarr, Marlon Spears (Bass), Greg Paul (Drums), Brandon Cordoba (Keys, Synth, Synth Bass), Ahmad DuBose-Dawson (Percussion) | Katalyst Collective | 4:06 |
-| 9 | motives | Dawn Richard | Dawn Richard, Greg Paul (Drums), Brandon Cordoba (Keys, Synth, Synth Bass), Ahmad DuBose-Dawson (Percussion), David Otis (Saxophone), Jonah Levine (Trombone) | Dawn Richard, Katalyst Collective (Executive) | 4:48 |
-| 10 | fiesta | Dawn Richard | Dawn Richard, Marlon Spears (Bass), Greg Paul (Drums), Ahmad DuBose-Dawson (Percussion), Brandon Cordoba (Piano, Keys, Synth, Synth Bass), David Otis (Saxophone), Jonah Levine (Trombone), Louisiana French @LouisianaCreole (Voice) | Dawn Richard, Katalyst Collective (Executive) | 6:08 |
-| 11 | faith in the fire | Dawn Richard | Dawn Richard, Brian Sanborn (Guitar), Caleb Wright (Guitar), Brandon Cordoba (Keys, Synth Pads), Greg Paul (Percussion) | Caleb Wright | 4:16 |
+| No. | Title | Composer | Performer | Producer | Time |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Muse (feat. Pharrell Williams) | John Stephens, Pharrell Williams | John Legend feat. Pharrell Williams | Pharrell Williams | 2:43 |
+| 2 | Pray for Ya | John Stephens, Pharrell Williams, Kawan "KP" Prather, Samm Henshaw | John Legend | Pharrell Williams | 3:18 |
+| 3 | Her Introduction | Matt Jones | John Legend | Pharrell Williams | 0:19 |
+| 4 | Her (feat. Pharrell Williams) | John Stephens, Pharrell Williams, Kawan "KP" Prather, Samm Henshaw | John Legend feat. Pharrell Williams | Pharrell Williams | 2:44 |
+| 5 | Daylight | John Stephens, Pharrell Williams, Samm Henshaw, Wayne Hector | John Legend | Pharrell Williams | 3:17 |
+| 6 | Get Back (feat. Pharrell Williams) | John Stephens, Pharrell Williams, Kawan "KP" Prather | John Legend feat. Pharrell Williams | Pharrell Williams | 3:35 |
+| 7 | Are You Ok? (feat. Pharrell Williams) | John Stephens, Pharrell Williams, Kawan "KP" Prather, Levens Jean | John Legend feat. Pharrell Williams | Pharrell Williams | 2:38 |
+| 8 | Under the Bridge Introduction | Matt Jones, Pharrell Williams | John Legend | Pharrell Williams | 0:29 |
+| 9 | Under the Bridge | John Stephens, Pharrell Williams, Kawan "KP" Prather, Levens Jean | John Legend | Pharrell Williams | 3:00 |
+| 10 | Next Time (feat. Pharrell Williams) | John Stephens, Pharrell Williams, Samm Henshaw | John Legend feat. Pharrell Williams | Pharrell Williams | 3:27 |
+| 11 | Bodies on the Floor – Taps Intro | Public domain | John Legend | Pharrell Williams | 0:18 |
+| 12 | Bodies on the Floor (feat. Clipse) | John Stephens, Pharrell Williams, Terrence Thornton, Gene Thornton, Samm Henshaw | John Legend feat. Clipse | Pharrell Williams | 3:48 |
+| 13 | Doing Me | John Stephens, Pharrell Williams | John Legend | Pharrell Williams | 3:15 |
+| 14 | Fireflies (feat. Pharrell Williams) | Pharrell Williams | John Legend feat. Pharrell Williams | Pharrell Williams | 3:02 |
+| 15 | Everything | John Stephens, Pharrell Williams | John Legend | Pharrell Williams | 3:23 |
+| 16 | Sail Off | John Stephens, Pharrell Williams, Samm Henshaw | John Legend | Pharrell Williams | 3:31 |
+```
