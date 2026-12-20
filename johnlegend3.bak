@@ -273,7 +273,7 @@ function MM_jumpMenu(selObj, restore) {
 					<TR>
 						<TD colspan="5">
 					      <!-- #BeginEditable "H" -->
-            <table class="size" cellspacing="0" cellpadding="2" width="95%">
+              <table class="t3-p">
         <TBODY>
           <TR>
             <TD></TD>
@@ -403,8 +403,12 @@ function MM_jumpMenu(selObj, restore) {
 					</TR>
 					<TR> 
 						<TD colspan="5"><!-- #BeginEditable "L" -->
-            <table border="0">
+            <table class="t4">
               <tbody>
+                <tr>
+                  <td><a href="johnlegend7.htm"><img src="gif/johnlegend7M.jpg" border="0" alt="[John Legend / Muse]" width="75"></a></td>
+                  <td><a href="johnlegend7.htm">John Legend / Muse</a></td>
+                </tr>
                 <tr>
                   <td><a href="johnlegend6.htm"><img src="gif/johnlegend6M.jpg" width="75" border="0" alt="[John Legend / Bigger Love]"></a></td>
                   <td><a href="johnlegend6.htm">John Legend / Bigger Love</a></td>

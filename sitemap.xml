@@ -4,7 +4,7 @@
     <loc>http://bm.planetky.com/index.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-    <lastmod>2026-12-06T06:17:46+00:00</lastmod>
+    <lastmod>2026-12-12T06:23:20+00:00</lastmod>
   </url>
   <url>
     <loc>http://bm.planetky.com/2131.htm</loc>
@@ -898,7 +898,7 @@
     <loc>http://bm.planetky.com/cd.htm</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-    <lastmod>2026-12-06T06:17:47+00:00</lastmod>
+    <lastmod>2026-12-12T06:23:21+00:00</lastmod>
   </url>
   <url>
     <loc>http://bm.planetky.com/cd1998.htm</loc>
@@ -2338,25 +2338,25 @@
     <loc>http://bm.planetky.com/johnlegend1.htm</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-    <lastmod>2026-07-25T07:24:08+00:00</lastmod>
+    <lastmod>2026-12-12T06:26:53+00:00</lastmod>
   </url>
   <url>
     <loc>http://bm.planetky.com/johnlegend2.htm</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-    <lastmod>2026-07-25T07:24:08+00:00</lastmod>
+    <lastmod>2026-12-12T06:28:22+00:00</lastmod>
   </url>
   <url>
     <loc>http://bm.planetky.com/johnlegend3.htm</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-    <lastmod>2026-07-25T07:24:08+00:00</lastmod>
+    <lastmod>2026-12-12T06:30:04+00:00</lastmod>
   </url>
   <url>
     <loc>http://bm.planetky.com/johnlegend4.htm</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-    <lastmod>2026-07-25T07:24:08+00:00</lastmod>
+    <lastmod>2026-12-12T06:29:08+00:00</lastmod>
   </url>
   <url>
     <loc>http://bm.planetky.com/joi1.htm</loc>
@@ -5764,7 +5764,7 @@
     <loc>http://bm.planetky.com/johnlegend5.htm</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-    <lastmod>2026-07-25T07:24:08+00:00</lastmod>
+    <lastmod>2026-12-12T06:21:59+00:00</lastmod>
   </url>
   <url>
     <loc>http://bm.planetky.com/migos1.htm</loc>
@@ -6760,7 +6760,7 @@
     <loc>http://bm.planetky.com/johnlegend6.htm</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-    <lastmod>2026-07-25T07:22:15+00:00</lastmod>
+    <lastmod>2026-12-12T06:22:27+00:00</lastmod>
   </url>
   <url>
     <loc>http://bm.planetky.com/jazmine4.htm</loc>
@@ -16169,5 +16169,11 @@
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <lastmod>2026-12-06T06:17:16+00:00</lastmod>
+  </url>
+  <url>
+    <loc>http://bm.planetky.com/johnlegend7.htm</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <lastmod>2026-12-12T06:22:53+00:00</lastmod>
   </url>
 </urlset>
