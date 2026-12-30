@@ -72,9 +72,6 @@ node Bob/allmusic_track_scraper.js <AllMusic アルバム URL> my_album_tracks.h
 
 以下のカンマ区切り形式でゲストリストを作成
 Guest1, Guest2, Guest3
-```
-
----
 
 ### 6. アルバムレビューを書く
 - NotebookLM で `/review` を実行し、レビュー本文を作成・推敲。

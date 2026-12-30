@@ -4,7 +4,7 @@
     <loc>http://bm.planetky.com/index.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-    <lastmod>2026-12-12T06:23:20+00:00</lastmod>
+    <lastmod>2026-12-27T08:55:11+00:00</lastmod>
   </url>
   <url>
     <loc>http://bm.planetky.com/2131.htm</loc>
@@ -898,7 +898,7 @@
     <loc>http://bm.planetky.com/cd.htm</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-    <lastmod>2026-12-12T06:23:21+00:00</lastmod>
+    <lastmod>2026-12-27T08:59:51+00:00</lastmod>
   </url>
   <url>
     <loc>http://bm.planetky.com/cd1998.htm</loc>
@@ -6718,7 +6718,7 @@
     <loc>http://bm.planetky.com/victoriamonet1.htm</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-    <lastmod>2026-07-25T07:22:47+00:00</lastmod>
+    <lastmod>2026-12-27T08:57:28+00:00</lastmod>
   </url>
   <url>
     <loc>http://bm.planetky.com/liannelahavas1.htm</loc>
@@ -7054,7 +7054,7 @@
     <loc>http://bm.planetky.com/isaiahrashad1.htm</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-    <lastmod>2026-07-25T07:22:11+00:00</lastmod>
+    <lastmod>2026-12-20T06:34:21+00:00</lastmod>
   </url>
   <url>
     <loc>http://bm.planetky.com/summerwalker2.htm</loc>
@@ -15178,7 +15178,7 @@
     <loc>http://bm.planetky.com/victoriamonet2.htm</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-    <lastmod>2026-07-25T07:22:48+00:00</lastmod>
+    <lastmod>2026-12-27T08:58:15+00:00</lastmod>
   </url>
   <url>
     <loc>http://bm.planetky.com/dinnerparty2.htm</loc>
@@ -16156,7 +16156,7 @@
     <loc>http://bm.planetky.com/grammy2027.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-    <lastmod>2026-11-28T05:37:48+00:00</lastmod>
+    <lastmod>2026-12-27T05:20:44+00:00</lastmod>
   </url>
   <url>
     <loc>http://bm.planetky.com/rapsody4.htm</loc>
@@ -16175,5 +16175,17 @@
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
     <lastmod>2026-12-12T06:22:53+00:00</lastmod>
+  </url>
+  <url>
+    <loc>http://bm.planetky.com/isaiahrashad2.htm</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <lastmod>2026-12-20T06:33:30+00:00</lastmod>
+  </url>
+  <url>
+    <loc>http://bm.planetky.com/victoriamonet3.htm</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <lastmod>2026-12-27T08:59:20+00:00</lastmod>
   </url>
 </urlset>
